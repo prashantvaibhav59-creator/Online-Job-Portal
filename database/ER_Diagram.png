@@ -1,0 +1,61 @@
+
+# Online Job Portal – ER Diagram
+
+## Database Name: online_job_portal
+
+```mermaid
+erDiagram
+    USERS ||--o{ COMPANIES : owns
+    USERS ||--o{ RESUMES : uploads
+    USERS ||--o{ APPLICATIONS : submits
+    COMPANIES ||--o{ JOBS : posts
+    JOBS ||--o{ APPLICATIONS : receives
+    RESUMES ||--o{ APPLICATIONS : attached_to
+
+    USERS {
+        int user_id PK
+        string name
+        string email
+        string password
+        string role
+        timestamp created_at
+    }
+
+    COMPANIES {
+        int company_id PK
+        int user_id FK
+        string company_name
+        text description
+        string location
+        string website
+    }
+
+    JOBS {
+        int job_id PK
+        int company_id FK
+        string title
+        text description
+        string location
+        decimal salary
+        string job_type
+        string experience_required
+        timestamp posted_at
+        string status
+    }
+
+    RESUMES {
+        int resume_id PK
+        int user_id FK
+        string resume_file
+        timestamp created_at
+    }
+
+    APPLICATIONS {
+        int application_id PK
+        int job_id FK
+        int user_id FK
+        int resume_id FK
+        string status
+        timestamp applied_at
+    }
+```
