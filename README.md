@@ -59,29 +59,31 @@ All data lives in a linked MySQL database and is accessed from Java Servlets thr
 ## 📸 Screenshots
 
 ### Home page
-![Home page](docs/screenshots/home.png)
+![Home page](web/docs/screenshots/home.png)
 
 ### Browse by category
-![Browse by category](docs/screenshots/categories.png)
+![Browse by category](web/docs/screenshots/categories.png)
 
 ### Latest job opportunities
-![Latest jobs](docs/screenshots/latest-jobs.png)
+![Latest jobs](web/docs/screenshots/jobs.png)
 
 ### About section and footer
-![About and footer](docs/screenshots/about-footer.png)
+![About and footer](web/docs/screenshots/about.png)
 
 ### Login and Sign up
-![Login](docs/screenshots/login.png)
-![Sign up](docs/screenshots/signup.png)
+![Login](web/docs/screenshots/login.png)
+![Sign up](web/docs/screenshots/signup.png)
 
+<!-- Add these after uploading the images to web/docs/screenshots/ :
 ### My Applications (job seeker)
-![My Applications](docs/screenshots/my-applications.png)
+![My Applications](web/docs/screenshots/my-applications.png)
 
 ### Admin Login
-![Admin Login](docs/screenshots/admin-login.png)
+![Admin Login](web/docs/screenshots/admin-login.png)
 
 ### Admin Dashboard
-![Admin Dashboard](docs/screenshots/admin-dashboard.png)
+![Admin Dashboard](web/docs/screenshots/admin-dashboard.png)
+-->
 
 ---
 
@@ -186,12 +188,13 @@ Online-Job-Portal/
 │
 ├── web/
 │   ├── pages/                    # login.html, signup.html, admin-dashboard.html, my-applications.jsp
+│   ├── WEB-INF/                  # Web app configuration
 │   ├── css/                      # Stylesheets
 │   ├── js/                       # Scripts
-│   └── images/                   # Images and icons
-│
-├── docs/
-│   └── screenshots/              # Screenshots used in this README
+│   ├── images/                   # Images and icons
+│   ├── index.html                # Home page
+│   └── docs/
+│       └── screenshots/          # Screenshots used in this README
 │
 ├── pom.xml                       # Maven configuration (WAR packaging)
 └── README.md
@@ -398,7 +401,7 @@ All tests above were run manually on Windows 11 with Tomcat 10.1.60. Automated u
 
 | Member | Role | Contribution |
 |---|---|---|
-| Prashant Vaibhav ([@prashantvaibhav59-creator](https://github.com/prashantvaibhav59-creator)) | Team Lead, Backend and Admin | Backend development, Admin module, Servlets, GitHub management, README, UI/database integration |
+| Prashant Vaibhav ([@prashantvaibhav59-creator](https://github.com/prashantvaibhav59-creator)) | Backend and Admin | Backend development, Admin module, Servlets, GitHub management, README, UI/database integration |
 | Deepak Vasisth | Frontend UI/UX | Frontend development, homepage, login and sign-up pages, CSS and layout, screenshots, user-flow testing |
 | Vansh Choudhary | Database and Connectivity | Database design, MySQL connectivity, tables, primary/foreign keys, ER diagram, JDBC connection testing |
 
