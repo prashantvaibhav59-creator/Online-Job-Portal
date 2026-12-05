@@ -55,25 +55,25 @@ All data lives in a linked **MySQL** database and is accessed from Java Servlets
 ### Home page
 
 <p align="center">
-  <img src="docs/screenshots/home.png" alt="JobConnect home page with hero section and job search bar" width="100%">
+  <img src="web/docs/screenshots/home.png" alt="JobConnect home page with hero section and job search bar" width="100%">
 </p>
 
 ### Browse by category
 
 <p align="center">
-  <img src="docs/screenshots/categories.png" alt="Browse by category cards: Technology, Data and Analytics, Design, Business" width="100%">
+  <img src="web/docs/screenshots/categories.png" alt="Browse by category cards: Technology, Data and Analytics, Design, Business" width="100%">
 </p>
 
 ### Latest job opportunities
 
 <p align="center">
-  <img src="docs/screenshots/jobs.png" alt="Job cards showing title, description, location, salary and Apply Now button" width="100%">
+  <img src="web/docs/screenshots/jobs.png" alt="Job cards showing title, description, location, salary and Apply Now button" width="100%">
 </p>
 
 ### About section and footer
 
 <p align="center">
-  <img src="docs/screenshots/about.png" alt="About JobConnect section and footer" width="100%">
+  <img src="web/docs/screenshots/about.png" alt="About JobConnect section and footer" width="100%">
 </p>
 
 ### Login and Sign up
@@ -84,8 +84,8 @@ All data lives in a linked **MySQL** database and is accessed from Java Servlets
     <td align="center"><b>Sign up</b></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/login.png" alt="Account login page" width="100%"></td>
-    <td><img src="docs/screenshots/signup.png" alt="Create your account page" width="100%"></td>
+    <td><img src="web/docs/screenshots/login.png" alt="Account login page" width="100%"></td>
+    <td><img src="web/docs/screenshots/signup.png" alt="Create your account page" width="100%"></td>
   </tr>
 </table>
 
@@ -162,10 +162,9 @@ Online-Job-Portal/
 │   ├── pages/                # login.html, signup.html, admin-dashboard.html
 │   ├── css/                  # Stylesheets
 │   ├── js/                   # Scripts
-│   └── images/               # Images and icons
-│
-├── docs/
-│   └── screenshots/          # Screenshots used in this README
+│   ├── images/               # Images and icons
+│   └── docs/
+│       └── screenshots/      # Screenshots used in this README
 │
 ├── pom.xml                   # Maven configuration (WAR packaging)
 └── README.md
@@ -344,7 +343,7 @@ Login page: `http://localhost:8080/online-job-portal-1.0-SNAPSHOT/pages/login.ht
 
 | Member | Role | Responsibilities |
 |---|---|---|
-| **Prashant Vaibhav** ([@prashantvaibhav59-creator](https://github.com/prashantvaibhav59-creator)) | Backend and Admin | Servlets, admin module, GitHub repository, integration |
+| **Prashant Vaibhav** ([@prashantvaibhav59-creator](https://github.com/prashantvaibhav59-creator)) | Team Lead, Backend and Admin | Servlets, admin module, GitHub repository, integration |
 | **Deepak Vasisth** | Frontend UI/UX | Home, login and sign-up pages, CSS styling, page layout |
 | **Vansh Choudhary** | Database and Connectivity | Schema design, ER diagram, JDBC connection class and test |
 
