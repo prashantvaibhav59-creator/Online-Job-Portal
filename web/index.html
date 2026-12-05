@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobConnect | Find Your Next Opportunity</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Job<span>Connect</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="#jobs">Find Jobs</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="pages/login.html" class="login-link">Log In</a>
+            <a href="pages/signup.html" class="signup-btn">Sign Up</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="eyebrow">YOUR CAREER STARTS HERE</span>
+
+                <h1>
+                    Find the work that
+                    <span>moves you forward.</span>
+                </h1>
+
+                <p>
+                    Discover opportunities, connect with employers,
+                    and take the next step in your career.
+                </p>
+
+                <form class="search-form" action="#jobs" method="get">
+                    <div class="search-field">
+                        <label for="keyword">What are you looking for?</label>
+                        <input
+                            id="keyword"
+                            type="text"
+                            name="keyword"
+                            placeholder="Job title or keyword"
+                        >
+                    </div>
+
+                    <div class="search-field">
+                        <label for="location">Where?</label>
+                        <input
+                            id="location"
+                            type="text"
+                            name="location"
+                            placeholder="City or remote"
+                        >
+                    </div>
+
+                    <button type="submit">Search Jobs →</button>
+                </form>
+
+                <p class="search-note">
+                    Popular: Java Developer · Web Developer · AI/ML
+                </p>
+            </div>
+        </section>
+
+        <section class="categories section" id="categories">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">EXPLORE OPPORTUNITIES</span>
+                    <h2>Browse by category</h2>
+                </div>
+                <a href="#jobs" class="text-link">Explore jobs →</a>
+            </div>
+
+            <div class="category-grid">
+                <a href="#jobs" class="category-card" data-category="technology">
+                    <span class="category-icon">💻</span>
+                    <h3>Technology</h3>
+                    <p>Software, IT &amp; development</p>
+                </a>
+
+                <a href="#jobs" class="category-card" data-category="data">
+                    <span class="category-icon">📊</span>
+                    <h3>Data &amp; Analytics</h3>
+                    <p>Data science &amp; AI/ML</p>
+                </a>
+
+                <a href="#jobs" class="category-card" data-category="design">
+                    <span class="category-icon">🎨</span>
+                    <h3>Design</h3>
+                    <p>UI/UX &amp; creative roles</p>
+                </a>
+
+                <a href="#jobs" class="category-card" data-category="business">
+                    <span class="category-icon">📈</span>
+                    <h3>Business</h3>
+                    <p>Marketing &amp; management</p>
+                </a>
+            </div>
+        </section>
+
+        <section class="jobs-section section" id="jobs">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">HANDPICKED FOR YOU</span>
+                    <h2>Latest job opportunities</h2>
+                    <p>Explore roles to start building your future.</p>
+                </div>
+            </div>
+
+            <!-- JavaScript loads approved jobs from the database here -->
+            <div class="job-list">
+                <p>Loading approved jobs...</p>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <span class="eyebrow">ABOUT JOBCONNECT</span>
+            <h2>Your next opportunity is closer than you think.</h2>
+            <p>
+                JobConnect brings job seekers and employers together
+                through a simple, accessible job-search experience.
+            </p>
+            <a href="#jobs" class="signup-btn">Explore Opportunities</a>
+        </section>
+    </main>
+
+    <footer class="footer" id="contact">
+        <a href="index.html" class="logo">Job<span>Connect</span></a>
+        <p>Connecting talent with opportunity.</p>
+        <p>© 2026 JobConnect. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
