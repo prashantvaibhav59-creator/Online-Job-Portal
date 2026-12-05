@@ -1,20 +1,8 @@
-<div align="center">
-
 # JobConnect: Online Job Portal
 
-**A Java Servlet + JDBC + MySQL web application that connects job seekers, employers and admins.**
+A Java Servlet + JSP + JDBC + MySQL web application that connects job seekers, employers and admins.
 
-![Java](https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk&logoColor=white)
-![Servlets](https://img.shields.io/badge/Java-Servlets-blue?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-Database-00758F?style=for-the-badge&logo=mysql&logoColor=white)
-![Tomcat](https://img.shields.io/badge/Apache_Tomcat-10.1.60-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black)
-![Maven](https://img.shields.io/badge/Maven-WAR-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-
-**Team Codeforze** | Review 2 submission
-
-</div>
-
----
+**Team Codeforze | Review 2 submission**
 
 ## Table of Contents
 
@@ -36,191 +24,212 @@
 
 ## 📌 Project Overview
 
-**JobConnect** is a Java-based web application that brings job seekers and employers together on one platform. Job seekers can register, log in, browse and search jobs, and apply. Employers and admins have their own login and dashboard access.
+JobConnect is a Java-based web application that brings job seekers and employers together on one platform. Job seekers can register, log in, browse and search jobs, apply, and track their applications. Employers and admins have their own login and dashboard access.
 
-All data lives in a linked **MySQL** database and is accessed from Java Servlets through **JDBC**. The application is packaged as a Maven **WAR** and runs on **Apache Tomcat**.
+All data lives in a linked MySQL database and is accessed from Java Servlets through DAO classes and JDBC. The application is packaged as a Maven WAR and runs on Apache Tomcat.
 
-### Objectives
+**Objectives**
 
 - Provide one online platform for job seekers.
 - Simplify the job search and application process.
 - Give separate access to users, employers and administrators.
 - Manage all job-related data through a relational database.
-- Keep the code organised in clear layers (model, servlet, util, web).
+- Keep the code organised in clear layers (model, servlet, DAO, filter, util, web).
 
 ---
 
 ## 📸 Screenshots
 
 ### Home page
-
-<p align="center">
-  <img src="web/docs/screenshots/home.png" alt="JobConnect home page with hero section and job search bar" width="100%">
-</p>
+![Home page](docs/screenshots/home.png)
 
 ### Browse by category
-
-<p align="center">
-  <img src="web/docs/screenshots/categories.png" alt="Browse by category cards: Technology, Data and Analytics, Design, Business" width="100%">
-</p>
+![Browse by category](docs/screenshots/categories.png)
 
 ### Latest job opportunities
-
-<p align="center">
-  <img src="web/docs/screenshots/jobs.png" alt="Job cards showing title, description, location, salary and Apply Now button" width="100%">
-</p>
+![Latest jobs](docs/screenshots/latest-jobs.png)
 
 ### About section and footer
-
-<p align="center">
-  <img src="web/docs/screenshots/about.png" alt="About JobConnect section and footer" width="100%">
-</p>
+![About and footer](docs/screenshots/about-footer.png)
 
 ### Login and Sign up
+![Login](docs/screenshots/login.png)
+![Sign up](docs/screenshots/signup.png)
 
-<table align="center">
-  <tr>
-    <td align="center"><b>Login</b></td>
-    <td align="center"><b>Sign up</b></td>
-  </tr>
-  <tr>
-    <td><img src="web/docs/screenshots/login.png" alt="Account login page" width="100%"></td>
-    <td><img src="web/docs/screenshots/signup.png" alt="Create your account page" width="100%"></td>
-  </tr>
-</table>
+### My Applications (job seeker)
+![My Applications](docs/screenshots/my-applications.png)
+
+### Admin Login
+![Admin Login](docs/screenshots/admin-login.png)
+
+### Admin Dashboard
+![Admin Dashboard](docs/screenshots/admin-dashboard.png)
 
 ---
 
 ## ✨ Features and Current Status
 
-| Module | Feature | Status |
+### Job Seeker
+
+| Feature | Description | Status |
 |---|---|---|
-| **Job Seeker** | User registration | ✅ Done |
-| | User login and logout | ✅ Done |
-| | View available jobs | ✅ Done |
-| | Search jobs by keyword and location | ✅ Done |
-| | Apply for jobs | ✅ Done |
-| | User dashboard | ✅ Done |
-| **Employer** | Employer login | ✅ Done |
-| | Company profile stored in database | ✅ Done |
-| | Post and manage jobs, view applicants | 🔜 Future scope |
-| **Admin** | Admin login | ✅ Done |
-| | Admin dashboard | ✅ Done |
-| | Manage users and approve job posts | 🔜 Future scope |
+| User Registration | Register a new account | ✅ Done |
+| User Login | Log in using registered credentials | ✅ Done |
+| Logout | Log out from the application | ✅ Done |
+| View Jobs | Browse available job listings | ✅ Done |
+| Search Jobs | Search for available jobs | ✅ Done |
+| Apply for Jobs | Apply for available jobs | ✅ Done |
+| User Dashboard (My Applications) | View applied jobs and their application status | ✅ Done |
+
+### Employer
+
+| Feature | Status |
+|---|---|
+| Employer login | ✅ Done |
+| Company profile stored in database | ✅ Done |
+| Post jobs | 🔜 Future scope |
+| Manage jobs | 🔜 Future scope |
+| View applicants | 🔜 Future scope |
+
+### Admin
+
+| Feature | Status |
+|---|---|
+| Admin login | ✅ Done |
+| Admin dashboard (protected by SecurityFilter) | ✅ Done |
+| Manage users | 🔜 Future scope |
+| Approve job posts | 🔜 Future scope |
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 
 | Technology | Purpose |
 |---|---|
-| **Java 21** | Core backend language |
-| **Java Servlets** | Request handling and server-side processing |
-| **JDBC** (`com.mysql.cj.jdbc.Driver`) | Connects Java to MySQL |
-| **MySQL** | Relational database (`online_job_portal`) |
-| **HTML, CSS, JavaScript** | Pages, styling and interactivity |
-| **Apache Tomcat 10.1.60** | Web server and servlet container |
-| **Maven** | Build tool and WAR packaging |
-| **Git and GitHub** | Version control and teamwork |
+| Java 21 | Core backend language |
+| Jakarta Servlet 6.0 | Request handling and server-side processing |
+| JSP | Server-side rendered pages (for example My Applications) |
+| JDBC (`com.mysql.cj.jdbc.Driver`) | Connects Java to MySQL |
+| MySQL | Relational database (`online_job_portal`) |
+| HTML, CSS, JavaScript | Pages, styling and interactivity |
+| Apache Tomcat 10.1.60 | Web server and servlet container |
+| Maven | Build tool and WAR packaging |
+| Git and GitHub | Version control and teamwork |
+
+Development and testing environment: Visual Studio Code on Windows 11.
 
 ---
 
-## 🏗️ System Architecture
+## 🏗 System Architecture
 
 ```
-┌──────────┐   HTTP    ┌───────────────┐   uses    ┌───────────────┐   JDBC   ┌───────────┐
-│ Browser  │ ───────▶  │ Java Servlets │ ───────▶  │ DBConnection  │ ───────▶ │   MySQL   │
-│ HTML/CSS │ ◀───────  │  (on Tomcat)  │ ◀───────  │   (util)      │ ◀─────── │ database  │
-│   / JS   │  response │ + Model       │           │               │          │           │
-└──────────┘           └───────────────┘           └───────────────┘          └───────────┘
+┌──────────────┐  HTTP   ┌───────────────┐        ┌──────────┐  JDBC   ┌───────────┐
+│   Browser    │ ──────▶ │ Java Servlets │ ─────▶ │   DAO    │ ──────▶ │   MySQL   │
+│ HTML/CSS/JS  │ ◀────── │ (on Tomcat)   │ ◀───── │ classes  │ ◀────── │ database  │
+│ + JSP pages  │ response│ + SecurityFilter       │ (DBConnection)      │           │
+└──────────────┘         └───────────────┘        └──────────┘         └───────────┘
 ```
 
-**Request flow:** the user clicks in the browser, a servlet receives the request, asks `DBConnection` for a JDBC connection, runs the SQL on MySQL, and sends the result back as a page. Each package has one job, so the code stays easy to read and extend.
+**Request flow**
+
+1. The user interacts with the frontend (HTML/CSS/JS or a JSP page).
+2. The request goes to a Java Servlet. `SecurityFilter` checks protected admin routes first.
+3. The servlet calls a DAO class.
+4. The DAO gets a connection from `DBConnection` and runs SQL through JDBC.
+5. MySQL returns the result to the DAO, then to the servlet.
+6. The servlet sends the response back as a page (HTML or JSP) or a redirect.
+
+Each layer has one job, so the code stays easy to read and extend.
 
 ---
 
-## 🗂️ Project Structure
+## 🗂 Project Structure
+
+> Note: this tree lists the key files. Keep it in sync with the actual repository whenever files are added or removed.
 
 ```
 Online-Job-Portal/
 │
 ├── database/
-│   ├── database.sql          # Database schema script
-│   └── ER_Diagram.png        # Entity relationship diagram
+│   ├── database.sql              # Database schema script
+│   └── ER_Diagram.png            # Entity relationship diagram
 │
 ├── src/
-│   ├── admin/                # AdminDashboard.java, AdminService.java
-│   ├── model/                # User, Company, Job, Application, Resume
-│   ├── servlet/              # AdminServlet.java and request servlets
-│   ├── dao/                  # Data access classes
-│   ├── employer/             # Employer module
-│   ├── jobseeker/            # Job seeker module
-│   ├── filter/               # Request filters
-│   └── util/                 # DBConnection.java, DBConnectionTest.java
+│   ├── admin/                    # AdminDashboard.java, AdminService.java
+│   ├── model/                    # User, Company, Job, Application, Resume
+│   ├── servlet/
+│   │   ├── AdminServlet.java
+│   │   └── MyApplicationsServlet.java
+│   ├── dao/
+│   │   └── ApplicationDAO.java   # Application data access (try-with-resources)
+│   ├── filter/
+│   │   └── SecurityFilter.java   # Protects the admin dashboard
+│   └── util/                     # DBConnection.java, DBConnectionTest.java
 │
 ├── web/
-│   ├── pages/                # login.html, signup.html, admin-dashboard.html
-│   ├── css/                  # Stylesheets
-│   ├── js/                   # Scripts
-│   ├── images/               # Images and icons
-│   └── docs/
-│       └── screenshots/      # Screenshots used in this README
+│   ├── pages/                    # login.html, signup.html, admin-dashboard.html, my-applications.jsp
+│   ├── css/                      # Stylesheets
+│   ├── js/                       # Scripts
+│   └── images/                   # Images and icons
 │
-├── pom.xml                   # Maven configuration (WAR packaging)
+├── docs/
+│   └── screenshots/              # Screenshots used in this README
+│
+├── pom.xml                       # Maven configuration (WAR packaging)
 └── README.md
 ```
 
 | Folder | What it holds |
 |---|---|
-| `model` | Plain Java classes that match the database tables |
-| `servlet` | Receives browser requests and sends responses |
-| `util` | The single place where the database connection is created |
-| `web` | Everything the browser shows |
+| model | Plain Java classes that match the database tables |
+| servlet | Receives browser requests and sends responses |
+| dao | Runs the SQL for each feature (for example applications) |
+| filter | Request filters such as `SecurityFilter` |
+| util | The single place where the database connection is created |
+| web | Everything the browser shows |
 
 ---
 
-## 🗄️ Database Design
+## 🗄 Database Design
 
-**Database name:** `online_job_portal`  |  **Tables:** 5  |  **Foreign keys:** 6
+Database name: `online_job_portal` | Tables: 5 | Foreign keys: 6
 
-<p align="center">
-  <img src="database/ER_Diagram.png" alt="Entity relationship diagram of the five tables" width="90%">
-</p>
+![ER Diagram](database/ER_Diagram.png)
 
 | Table | What it stores | Primary key | Foreign keys |
 |---|---|---|---|
 | `users` | Registered accounts: name, email, password, role, created_at | `user_id` | none |
-| `companies` | Employer / company profile: name, description, location, website | `company_id` | `user_id` → `users` |
-| `jobs` | Vacancies: title, description, location, salary, job_type, experience_required, posted_at, status | `job_id` | `company_id` → `companies` |
-| `resumes` | Resume file details of each user | `resume_id` | `user_id` → `users` |
-| `applications` | Which user applied to which job, with status and date | `application_id` | `job_id` → `jobs`, `user_id` → `users`, `resume_id` → `resumes` |
+| `companies` | Employer / company profile: name, description, location, website | `company_id` | `user_id` → users |
+| `jobs` | Vacancies: title, description, location, salary, job_type, experience_required, posted_at, status | `job_id` | `company_id` → companies |
+| `resumes` | Resume file details of each user | `resume_id` | `user_id` → users |
+| `applications` | Which user applied to which job, with status and date | `application_id` | `job_id` → jobs, `user_id` → users, `resume_id` → resumes |
 
-### How the data connects
+**How the data connects**
 
 1. A user registers, and the record is stored in `users`.
 2. A company is linked to a user through `companies`.
 3. A company posts vacancies, stored in `jobs`.
 4. A user uploads a resume, stored in `resumes`.
 5. When a user applies, `applications` links the correct user, job and resume through foreign keys.
+6. The My Applications page reads `applications` joined with `jobs` to show each job and its status.
+
+The full schema (constraints, default values, status values and timestamps) is in `database/database.sql`.
 
 ---
 
 ## 🔌 Database Connectivity
 
-Connectivity uses **JDBC** through one class, `util/DBConnection.java`, so the URL, user and driver live in a single place.
+Connectivity uses JDBC through one class, `util/DBConnection.java`, so the URL, user and driver live in a single place. DAO classes call `DBConnection.getConnection()` and close resources with try-with-resources.
 
 ```java
 public class DBConnection {
-
-    private static final String URL =
-            "jdbc:mysql://localhost:3306/online_job_portal";
+    private static final String URL  = "jdbc:mysql://localhost:3306/online_job_portal";
     private static final String USER = "root";
 
     private DBConnection() {}
 
     public static Connection getConnection() throws SQLException {
         String password = System.getenv("JOB_PORTAL_DB_PASSWORD");
-
         if (password == null || password.isEmpty()) {
             throw new SQLException("JOB_PORTAL_DB_PASSWORD is not set.");
         }
@@ -234,9 +243,7 @@ public class DBConnection {
 }
 ```
 
-- The **password is never written in the code**. It is read from the environment variable `JOB_PORTAL_DB_PASSWORD`.
-- If the variable is missing, the app stops with a clear error instead of connecting with a blank password.
-- `DBConnectionTest.java` checks the connection and prints `DATABASE CONNECTION SUCCESSFUL!` when it works.
+The password is never written in the code. It is read from the environment variable `JOB_PORTAL_DB_PASSWORD`. If the variable is missing, the app stops with a clear error instead of connecting with a blank password. `DBConnectionTest.java` checks the connection and prints `DATABASE CONNECTION SUCCESSFUL!` when it works.
 
 ---
 
@@ -247,10 +254,12 @@ public class DBConnection {
 | Tool | Version |
 |---|---|
 | JDK | 21 |
+| Maven | 3.10.0 (or a compatible 3.x) |
 | MySQL Server | 8.x recommended |
-| Apache Tomcat | 10.1.x |
-| Maven | 3.x |
+| Apache Tomcat | 10.1.x (tested on 10.1.60, Jakarta Servlet 6.0) |
 | Browser | Any modern browser |
+
+Tested on Windows 11 with Visual Studio Code.
 
 ### Step 1: Clone the repository
 
@@ -265,33 +274,39 @@ cd Online-Job-Portal
 CREATE DATABASE online_job_portal;
 ```
 
-Then import the schema:
+### Step 3: Import the schema
 
 ```bash
 mysql -u root -p online_job_portal < database/database.sql
 ```
 
-> If `database.sql` already creates the database, you can skip the `CREATE DATABASE` line.
+If `database.sql` already creates the database, you can skip the `CREATE DATABASE` line.
 
-### Step 3: Set the database password
+### Step 4: Set the database password
 
-The password is read from an environment variable. Set it **before** starting Tomcat or your IDE.
+The password is read from the environment variable `JOB_PORTAL_DB_PASSWORD`. Never put your real password in the code or in this README.
 
-**Windows (PowerShell):**
+**Windows PowerShell, current session only** (use this if you start Tomcat from the same window):
 
 ```powershell
-setx JOB_PORTAL_DB_PASSWORD "your_mysql_password"
+$env:JOB_PORTAL_DB_PASSWORD = "YOUR_MYSQL_PASSWORD"
 ```
 
-Close and reopen the terminal or IDE after this.
+**Windows, permanent:**
+
+```powershell
+setx JOB_PORTAL_DB_PASSWORD "YOUR_MYSQL_PASSWORD"
+```
+
+`setx` does not change the terminal you are already using. It only applies to terminals and IDEs opened afterwards, so close and reopen them.
 
 **Linux / macOS:**
 
 ```bash
-export JOB_PORTAL_DB_PASSWORD="your_mysql_password"
+export JOB_PORTAL_DB_PASSWORD="YOUR_MYSQL_PASSWORD"
 ```
 
-### Step 4: Build the WAR
+### Step 5: Build the WAR
 
 ```bash
 mvn clean package
@@ -299,41 +314,63 @@ mvn clean package
 
 This creates `target/online-job-portal-1.0-SNAPSHOT.war`.
 
-### Step 5: Deploy on Tomcat
+### Step 6: Deploy on Tomcat
 
-1. Copy the WAR file into Tomcat's `webapps` folder.
-2. Start Tomcat (`bin/startup.bat` on Windows, `bin/startup.sh` on Linux/macOS) from the same terminal where the environment variable is set.
+Copy the WAR file into Tomcat's `webapps` folder.
 
-### Step 6: Open the application
+### Step 7: Start Tomcat
 
-```
-http://localhost:8080/online-job-portal-1.0-SNAPSHOT/
-```
+Run `bin/startup.bat` (Windows) or `bin/startup.sh` (Linux/macOS) from the same terminal where the environment variable is set.
 
-Login page: `http://localhost:8080/online-job-portal-1.0-SNAPSHOT/pages/login.html`
+### Step 8: Open the application
+
+- Home: `http://localhost:8080/online-job-portal-1.0-SNAPSHOT/`
+- Login: `http://localhost:8080/online-job-portal-1.0-SNAPSHOT/pages/login.html`
 
 ---
 
 ## 🧪 Testing
 
-| # | Test | Expected result | Result |
+| # | Test case | Expected result | Result |
 |---|---|---|---|
-| 1 | Run `DBConnectionTest` | Prints `DATABASE CONNECTION SUCCESSFUL!` | ✅ Pass |
-| 2 | Deploy WAR on Tomcat 10.1.60 | App opens at `localhost:8080` | ✅ Pass |
-| 3 | Open the home page | Hero, search bar and categories load | ✅ Pass |
-| 4 | Latest job opportunities section | Job cards load from the `jobs` table | ✅ Pass |
-| 5 | Open the login page | Email and password form is shown | ✅ Pass |
-| 6 | Open the sign-up page | Name, email, account type and password form is shown | ✅ Pass |
+| 1 | Database connection (`DBConnectionTest`) | Connects to MySQL and prints `DATABASE CONNECTION SUCCESSFUL!` | ✅ Pass |
+| 2 | Maven build (`mvn clean package`) | WAR file builds successfully | ✅ Pass |
+| 3 | Tomcat deployment | Application deploys and opens at `localhost:8080` | ✅ Pass |
+| 4 | Homepage | Hero, search bar and categories load correctly | ✅ Pass |
+| 5 | Job listings | Job cards load from the `jobs` table | ✅ Pass |
+| 6 | User registration | New user can register | ✅ Pass |
+| 7 | User login | Registered user can log in | ✅ Pass |
+| 8 | Job search | User can search for jobs | ✅ Pass |
+| 9 | Apply for jobs | User can submit an application | ✅ Pass |
+| 10 | My Applications | User sees applied jobs and their status | ✅ Pass |
+| 11 | Admin login | Admin can log in | ✅ Pass |
+| 12 | Admin dashboard security | Unauthorized user is redirected to the login page | ✅ Pass |
+| 13 | Logout | User can log out | ✅ Pass |
+
+All tests above were run manually on Windows 11 with Tomcat 10.1.60. Automated unit tests (JUnit) are part of future work.
 
 ---
 
 ## 🔒 Security
 
-- **No secrets in the repository:** the database password comes from an environment variable.
+### Implemented
+
+- **Admin dashboard protection:** `SecurityFilter` guards the admin dashboard.
+- **Session check:** admin authentication is verified using an HTTP session.
+- **Redirect on unauthorized access:** users without a valid admin session are sent to the login page.
+- **No secrets in the repository:** the database password comes from the `JOB_PORTAL_DB_PASSWORD` environment variable.
 - **Single connection class:** `DBConnection` has a private constructor and one `getConnection()` method.
 - **Fail-safe setup:** a missing password stops the app with a clear error.
 - **Data integrity:** a `role` column separates account types, and foreign keys keep records valid.
-- **Planned hardening:** BCrypt password hashing, `PreparedStatement` everywhere, a login session filter and input validation.
+
+### Future improvements
+
+- BCrypt password hashing.
+- Stronger session management.
+- Authentication and authorization checks for all user and employer pages.
+- Review all SQL queries to use `PreparedStatement` consistently.
+- Better server-side input validation.
+- Better error handling that does not expose technical details.
 
 ---
 
@@ -341,29 +378,23 @@ Login page: `http://localhost:8080/online-job-portal-1.0-SNAPSHOT/pages/login.ht
 
 **Team Codeforze**
 
-| Member | Role | Responsibilities |
+| Member | Role | Contribution |
 |---|---|---|
-| **Prashant Vaibhav** ([@prashantvaibhav59-creator](https://github.com/prashantvaibhav59-creator)) | Backend and Admin | Servlets, admin module, GitHub repository, integration |
-| **Deepak Vasisth** | Frontend UI/UX | Home, login and sign-up pages, CSS styling, page layout |
-| **Vansh Choudhary** | Database and Connectivity | Schema design, ER diagram, JDBC connection class and test |
+| Prashant Vaibhav ([@prashantvaibhav59-creator](https://github.com/prashantvaibhav59-creator)) | Team Lead, Backend and Admin | Backend development, Admin module, Servlets, GitHub management, README, UI/database integration |
+| Deepak Vasisth | Frontend UI/UX | Frontend development, homepage, login and sign-up pages, CSS and layout, screenshots, user-flow testing |
+| Vansh Choudhary | Database and Connectivity | Database design, MySQL connectivity, tables, primary/foreign keys, ER diagram, JDBC connection testing |
 
 ---
 
 ## 🔮 Future Scope
 
-- **Employer tools:** post and manage jobs, view applicants.
-- **Resume upload:** upload resumes and track application status.
-- **Admin control:** manage users, approve or remove job posts.
-- **Advanced search:** filter by salary, job type and experience.
-- **Stronger security:** password hashing and a login session filter.
-- **Alerts:** email alerts and job recommendations.
+- Employer tools: post jobs, manage jobs, view applicants.
+- Resume upload and management.
+- Admin control: manage users, approve or remove job posts.
+- Advanced search: filter by salary, job type and experience.
+- Stronger security: BCrypt password hashing and complete role-based access control.
+- Application status notifications (email alerts) and job recommendations.
 
 ---
 
-<div align="center">
-
-**JobConnect: connecting talent with opportunity.**
-
-[View on GitHub](https://github.com/prashantvaibhav59-creator/Online-Job-Portal)
-
-</div>
+*JobConnect: connecting talent with opportunity.*
