@@ -343,7 +343,7 @@ Login page: `http://localhost:8080/online-job-portal-1.0-SNAPSHOT/pages/login.ht
 
 | Member | Role | Responsibilities |
 |---|---|---|
-| **Prashant Vaibhav** ([@prashantvaibhav59-creator](https://github.com/prashantvaibhav59-creator)) | Team Lead, Backend and Admin | Servlets, admin module, GitHub repository, integration |
+| **Prashant Vaibhav** ([@prashantvaibhav59-creator](https://github.com/prashantvaibhav59-creator)) | Backend and Admin | Servlets, admin module, GitHub repository, integration |
 | **Deepak Vasisth** | Frontend UI/UX | Home, login and sign-up pages, CSS styling, page layout |
 | **Vansh Choudhary** | Database and Connectivity | Schema design, ER diagram, JDBC connection class and test |
 
