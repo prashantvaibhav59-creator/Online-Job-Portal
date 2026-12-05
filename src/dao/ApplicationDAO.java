@@ -1,13 +1,13 @@
 package dao;
 
-import util.DBConnection;
-
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
+
+import util.DBConnection;
 
 public class ApplicationDAO {
 
@@ -92,4 +92,40 @@ public class ApplicationDAO {
             return ps.executeUpdate() > 0;
         }
     }
+    public List<String[]> getApplicationsByUserId(int userId)
+        throws SQLException {
+
+    List<String[]> applications = new ArrayList<>();
+
+    String sql = """
+        SELECT
+            a.application_id,
+            j.title,
+            a.status,
+            a.applied_at
+        FROM applications a
+        JOIN jobs j ON a.job_id = j.job_id
+        WHERE a.user_id = ?
+        ORDER BY a.applied_at DESC
+        """;
+
+    try (Connection con = DBConnection.getConnection();
+         PreparedStatement ps = con.prepareStatement(sql)) {
+
+        ps.setInt(1, userId);
+
+        try (ResultSet rs = ps.executeQuery()) {
+            while (rs.next()) {
+                applications.add(new String[] {
+                    String.valueOf(rs.getInt("application_id")),
+                    rs.getString("title"),
+                    rs.getString("status"),
+                    String.valueOf(rs.getTimestamp("applied_at"))
+                });
+            }
+        }
+    }
+
+    return applications;
+}
 }
