@@ -1,13 +1,14 @@
 package servlet;
 
+import java.io.IOException;
+
 import admin.AdminService;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
-
-import java.io.IOException;
+import jakarta.servlet.http.HttpSession;
 
 @WebServlet("/admin-login")
 public class AdminServlet extends HttpServlet {
@@ -27,13 +28,25 @@ public class AdminServlet extends HttpServlet {
         String email = request.getParameter("email");
         String password = request.getParameter("password");
 
-        if (adminService.adminLogin(email, password)) {
+        if (email == null || password == null ||
+                email.trim().isEmpty() || password.isEmpty()) {
+            response.sendRedirect(
+                request.getContextPath() + "/pages/login.html?error=1");
+            return;
+        }
 
-            response.sendRedirect("pages/admin-dashboard.html");
+        if (adminService.adminLogin(email.trim(), password)) {
+
+            HttpSession session = request.getSession(true);
+            session.setAttribute("adminAuthenticated", true);
+            session.setAttribute("userRole", "ADMIN");
+
+            response.sendRedirect(
+                request.getContextPath() + "/pages/admin-dashboard.html");
 
         } else {
-
-            response.sendRedirect("pages/login.html?error=1");
+            response.sendRedirect(
+                request.getContextPath() + "/pages/login.html?error=1");
         }
     }
 }
