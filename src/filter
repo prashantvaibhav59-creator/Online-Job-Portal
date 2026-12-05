@@ -1,3 +1,0 @@
-git rm src/filter
-git commit -m "Remove empty src/filter file"
-git push
