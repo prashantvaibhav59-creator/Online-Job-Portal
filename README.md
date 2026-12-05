@@ -1,8 +1,26 @@
-# JobConnect: Online Job Portal
+<div align="center">
 
-A Java Servlet + JSP + JDBC + MySQL web application that connects job seekers, employers and admins.
+# 💼 JobConnect: Online Job Portal
 
-**Team Codeforze | Review 2 submission**
+### *Connecting talent with opportunity*
+
+A Java Servlet + JSP + JDBC + MySQL web application that connects **job seekers**, **employers** and **admins**.
+
+<br>
+
+![Java](https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Servlets](https://img.shields.io/badge/Java%20Servlets-Jakarta%206.0-007396?style=for-the-badge&logo=java&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-8.x-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Tomcat](https://img.shields.io/badge/Tomcat-10.1-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black)
+![Maven](https://img.shields.io/badge/Maven-WAR-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+
+<br>
+
+🚀 **Team Codeforze** &nbsp;|&nbsp; 📝 **Review 2 Submission**
+
+</div>
+
+---
 
 ## Table of Contents
 
